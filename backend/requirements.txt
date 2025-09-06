@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+pydantic
+transformers
+sentence-transformers
+openai
+python-dotenv
+email-validator
+python-multipart
